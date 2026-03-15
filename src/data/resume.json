@@ -1,0 +1,100 @@
+{
+  "basics": {
+    "name": "VIVEK BAGANE",
+    "title": "Skilled ASP.NET and Full-Stack Developer",
+    "summary": "Skilled ASP.NET and Full-Stack Developer with 2+ years of experience in building scalable web applications and RESTful APIs. Proficient in ASP.NET Core, MVC, C#, Razor Pages, SQL Server, MySQL, and front-end technologies like React, Angular, JavaScript, and TypeScript. Experienced in delivering clean, maintainable code and user-focused solutions that enhance performance and efficiency.",
+    "location": "Pune, India",
+    "email": "vivekbagane9595@gmail.com",
+    "phone": "7038573857",
+    "links": {
+      "LinkedIn": "www.linkedin.com/in/vivek-bagane-407ab3137",
+      "GitHub": "https://github.com/codebyvivoo9595"
+    }
+  },
+  "experience": [
+    {
+      "company": "KFin Technologies Ltd.",
+      "role": "Software Engineer",
+      "dates": "Jan 2024 - Present",
+      "location": "Hyderabad, India",
+      "bullets": [
+        "Served as Full Stack Developer at K-Fin Technologies Ltd, specialising in the design and development of robust business logic for leading AMCs, including Nippon India Mutual Funds (NIMF), Quant Mutual Fund, and over 20 additional AMCs.",
+        "Skilled in building and optimising modules such as SIP, Exchange, Control Centre, MF Centre, and CPZ, contributing significantly to K-Fintech's versatile product suite.",
+        "Adept at delivering scalable, efficient, and innovative solutions tailored to dynamic business requirements.",
+        "Tech Stack: C#, ASP.NET, .NET Core, SQL Server, JavaScript, REST APIs, TFS, Agile Development, and Version Control."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "TASKMF – Internal Operations Platform",
+      "role": "Full-Stack Developer",
+      "context": "TASKMF is an internal enterprise application designed to manage and streamline investor data and transactions across various AMCs (Asset Management Companies) for KFintech. The platform includes multiple integrated modules such as IDEA, CPZ, Exchange, SMS, Dividend, and Redemption, each serving specific operational workflows.",
+      "bullets": [
+        "Developed and maintained modules using ASP.NET MVC/Core, C#, and SQL Server.",
+        "Built RESTful APIs for secure, scalable data exchange across services.",
+        "Integrated dynamic front-ends using Razor Pages, JavaScript, Bootstrap 5",
+        "Implemented business logic for investor onboarding, transaction processing, and communication (SMS), Redemptions.",
+        "Ensured clean, maintainable code with performance-focused solutions."
+      ],
+      "stack": "ASP.NET Core, MVC, C#, SQL Server, Razor Pages,Bootstrap 5, TFS, Git, Visual Studio"
+    },
+    {
+      "title": "SIP – Systematic Investment Plan Module",
+      "role": "Full-Stack Developer",
+      "context": "Part of: TASKMF – Internal Operations Platform. The SIP module is the core component of the TASKMF platform, responsible for managing all systematic investment transactions for investors across various AMCs. It handles end-to-end SIP lifecycle processes including registration, verification, status updates, and modifications.",
+      "bullets": [
+        "Developed and optimized critical workflows like SIP Registration, Pause, Cancellation, Reinstate, and Upfront Rejection using ASP.NET Core, C#, and SQL Server.",
+        "Implemented validation layers for Investor Verification and Checker Processes to ensure compliance and data accuracy.",
+        "Created a consolidated Folio Details One View interface for internal teams to monitor data.",
+        "Collaborated with business analysts to continuously improve SIP-related operations and performance."
+      ],
+      "stack": "ASP.NET Core, MVC, C#, SQL Server, Razor Pages, JavaScript, TypeScript, TFS, Git, Visual Studio"
+    },
+    {
+      "title": "DSS – Distributor Services System",
+      "role": "Full-Stack Developer",
+      "context": "Part of: IRIS – KFintech Internal Suite. DSS is a core sub-module of the IRIS platform, functioning as the backend system for distributor services across KFintech. It enables comprehensive distributor management and facilitates periodic report generation and downloads for various AMCs, including integration with market-linked data sources.",
+      "bullets": [
+        "Developed and maintained dynamic, responsive UIs using React, Formic, and TypeScript.",
+        "Implemented backend services with Node.js for report generation, distributor onboarding, and data processing.",
+        "Integrated market-linked data feeds for accurate and real-time reporting to AMCs.",
+        "Built secure interfaces for distributor authentication and access to performance reports.",
+        "Collaborated with cross-functional teams to ensure business requirements were met with optimal performance and usability."
+      ],
+      "stack": "React, Formic, Node.js, TypeScript,Git, GitLab CI/CD, Postman, VS Code"
+    },
+    {
+      "title": "KBOLT – KFintech Branches Online Transaction System",
+      "role": "Full-Stack Developer",
+      "context": "KBOLT is a web-based transaction management platform designed to automate and streamline KFintech’s branch-level operations. It enables efficient handling of investor transactions, statement generation, compliance checks, and real-time reporting, significantly reducing manual effort and improving accuracy.",
+      "bullets": [
+        "Developed and maintained key modules using ASP.NET Core, C#, SQL Server, and Angular.",
+        "Integrated features like Work Allocation, Checker Module, and Compliance Management to ensure accuracy and adherence to regulatory standards.",
+        "Built a Customizable Dashboard for branch operations teams, offering real-time data insights.",
+        "Implemented Image-Based Processing and Digital Investor Services to enhance the end-user experience.",
+        "Contributed to the Automation Engine and New Future Services pipeline to extend platform capabilities.",
+        "Ensured Secure Architecture & Hosting practices were followed throughout development."
+      ],
+      "stack": "Angular, ASP.NET Core, C#, SQL Server, Git, Visual Studio"
+    }
+  ],
+  "skills": {
+    "Backend": ["Asp.Net", "MVC", "API", "Asp.Net Core", "C#", "NodeJs"],
+    "Database": ["SQL Server", "MySQL"],
+    "Frontend": ["React", "Angular", "JavaScript", "TypeScript", "Razor Pages", "XAML"],
+    "Tools": ["Visual Studio", "Git", "TFS", "Postman", "VS Code"],
+    "Cloud": ["AWS", "Azure"]  
+  },
+  "education": [
+    "PG-Diploma | Centre for Development of Advanced Computing (C-DAC) | Mumbai 2023",
+    "Bachelor of Technology | Dr. Babasaheb Ambedkar Technological University | Lonere 2021"
+  ],
+  "certifications": [
+    "Databases and MySQL for Data Science Course by IBM | Coursera",
+    "REST API : Infosys | Springboard"
+  ],
+  "achievements": [],
+  "awards": [],
+  "extra": []
+}
